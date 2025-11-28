@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<meta name="description" content="静かな緑に囲まれたレストラン「みどりの食卓」のメニューについてのページです。">
+	<title>メニュー｜みどりの食卓</title>
+	<link rel="icon" href="../favicon.ico">
+	<!-- js -->
+	<script src="../assets/js/jquery-3.7.1.min.js"></script>
+	<script src="../assets/js/script.js"></script>
+	<!-- css -->
+	<link rel="stylesheet" href="../assets/css/reset.css">
+	<link rel="stylesheet" href="../assets/css/common.css">
+	<link rel="stylesheet" href="../assets/css/menu.css">
+	<link rel="stylesheet" href="../assets/css/menu_sp.css">
+	<link rel="stylesheet" href="../assets/css/common_sp.css" media="(max-width: 700px)">
+</head>
+<body id="menuPage">
+<header>
+	<div class="wrapper">
+		<h1><a href="../index.html"><img src="../assets/images/logo.png" alt="みどりの食卓" width="80" height="80"></a><span>みどりの食卓</span></h1>
+		<nav>
+			<input name="menu" type="checkbox" id="menu">
+			<ul>
+				<li class="menu1"><a href="../index.html">ホーム</a></li>
+				<li class="menu2"><a href="../menu/index.html">メニュー</a></li>
+				<li class="menu3"><a href="../product/index.html">生産者のこだわり</a></li>
+				<li class="menu4"><a href="../access/index.html">アクセス</a></li>
+				<li class="menu5"><a href="../reservation/index.html">予約フォーム</a></li>
+			</ul>
+		</nav>
+		<label for="menu" class="sp"><img src="../assets/images/nav.png" alt="ナビ" width="34" height="34"></label>
+	<!--/.wrapper--></div>
+</header>
+
+<main class="contents">
+	<div class="wrapper">
+		
+		<section>
+			<div class="hero">
+				<img src="../assets/images/menu_herovisual.jpg" alt="料理メニューの写真" width="6273" height="3996">
+			</div>
+			<h2>メニュー</h2>
+	</section>
+		<!-- =============================
+		MENU SECTION START
+		============================= -->
+	<section>
+		
+	<div class="menu-section">
+	<!-- ===== 左：Lunch Menu ===== -->
+	<div class="menu-column menu-lunch">
+		
+		<h3 class="menu-subtitle lunch-title">＜ランチメニュー＞</h3>
+		<p class="lunch-sbtext">当店自慢のパスタか釜焼ピザから１つお選びください。<br>
+		本日のサラダ・ドリンク付き。2000円（税込）</p>
+
+		<h4>パスタまたはピザ（お好きなものを１つお選びください）</h4>
+
+		<h5>ーパスター</h5>
+		<ul>
+		<li>新鮮なバジルで作ったスパゲティジェノベーゼ</li>
+		<li>スパゲッティー、ニンニク・唐辛子・グラナパダーノのアラビアータ</li>
+		</ul>
+
+		<h5>ー釜焼ピザー</h5>
+		<ul>
+		<li>マルゲリータ（トマトソース／モッツァレッラ／バジル）</li>
+		<li>デリカータ（モッツァレッラ／ブリーチーズ／ベーコン）</li>
+		</ul>
+
+		<h5>ードリンクー</h5>
+		<ul>
+		<li>コーヒー / 紅茶</li>
+		</ul>
+	</div>
+
+	<!-- ===== 右：Dinner Menu (A/B Tabs) ===== -->
+	<div class="menu-column menu-dinner">
+		<h3>＜ディナーメニュー＞</h3>
+		<!-- タブリンク -->
+		<nav class="dinner-tabs">
+		<a href="#courseA" class="active">Aコース</a>
+		<a href="#courseB">Bコース</a>
+		</nav>
+
+		<!-- ===== Dinner Course A ===== -->
+		<div id="courseA" class="dinner-course active">
+		<h3>＜Aコース＞</h3>
+		<p>Aコース：ピザ、パスタ、メインの中から1つお選びください。<br>
+		シェフおすすめの前菜、デザート、食後のドリンク付き。4000円（税込）</p>
+
+		<h4>シェフのおすすめ前菜</h4>
+		<p>前菜３種盛り合わせ</p>
+
+		<h4>パスタ</h4>
+		<ul>
+			<li>スパゲッティー、ヴォンゴレビアンコ</li>
+			<li>スパゲッティー、ニンニク・唐辛子・グラナパダーノのアラビアータ</li>
+			<li>タリアテッレ、ボローニャ風ミートソース</li>
+		</ul>
+
+		<h4>釜焼ピッツァ</h4>
+		<ul>
+			<li>マルゲリータ（トマトソース／モッツァレッラ／バジル）</li>
+			<li>ロマーナ（トマトソース／モッツァレッラ／アンチョビ／ニンニク／ケッパー／バジル）</li>
+			<li>デリカータ（モッツァレッラ／ブリーチーズ／ベーコン）</li>
+		</ul>
+
+		<h4>メインディッシュ</h4>
+		<ul>
+			<li>カジキマグロのパン粉焼き</li>
+			<li>大山鶏のオーブン焼き</li>
+			<li>和牛ステーキ(+1,000円/1名)</li>
+		</ul>
+
+		<h4>デザート</h4>
+		<p>本日のデザート２種盛り合わせ</p>
+		</div>
+
+		<!-- ===== Dinner Course B ===== -->
+		<div id="courseB" class="dinner-course">
+		<h3>＜Bコース＞</h3>
+		<p>Bコース：ピザ、パスタ、メインの中から1つお選びください。<br>
+		ウェルカムドリンク：ハウスワインまたはソフトドリンクをお選びください。<br>
+		シェフおすすめの前菜、デザート、食後のドリンク付き。6000円（税込）</p>
+
+		<h4>シェフのおすすめ前菜</h4>
+		<p>前菜５種盛り合わせ</p>
+
+		<h4>※その他のメニュー構成はAコースと同様です。</h4>
+		</div>
+
+	</div>
+	</div>
+	</section>
+	<!-- =============================
+		MENU SECTION END
+		============================= -->
+		<!-- =============================
+		DRINK SECTION
+		============================= -->
+	<section class="menu-drink">
+		<h2>ドリンクメニュー</h2>
+	<div class="menu-column">
+		
+
+		<!-- ソフトドリンク -->
+		<h3 class="drink-table-header">＜ソフトドリンク＞</h3>
+		<dl class="drink-table">
+			<div class="drink-table-cell">
+				<dt>デカフェコーヒー</dt>
+				<dd>450円</dd>
+			</div>
+			<div class="drink-table-cell">
+				<dt>エスプレッソ</dt>
+				<dd>400円</dd>
+			</div>
+			<div class="drink-table-cell">
+				<dt>カプチーノ</dt>
+				<dd>450円</dd>
+			</div>
+			<div class="drink-table-cell">
+				<dt>カフェ・ラ・テ</dt>
+				<dd>550円</dd>
+			</div>
+			<div class="drink-table-cell">
+				<dt>有機栽培・紅茶（ポット）</dt>
+				<dd>500円</dd>
+			</div>
+			<div class="drink-table-cell">
+				<dt>ハーブティー（ポット）</dt>
+				<dd>500円</dd>
+			</div>
+			<div class="drink-table-cell">
+				<dt>アイスコーヒー・アイスティー</dt>
+				<dd>550円</dd>
+			</div>
+			<div class="drink-table-cell is-border-none">
+				<dt>無農薬ジュース（みかん・りんご）</dt>
+				<dd>400円</dd>
+			</div>
+		</dl>
+
+		<!-- アルコール -->
+		<h3>＜アルコール＞</h3>
+		<dl class="drink-table">
+			<div class="drink-table-cell">
+				<dt>ビール</dt>
+				<dd>600円</dd>
+			</div>
+			<div class="drink-table-cell is-border-none">
+				<dt>グラスワイン（赤・白）</dt>
+				<dd>600円</dd>
+			</div>
+		</dl>
+	</div>
+	</section>
+	<!-- =============================
+		menuconsept SECTION
+		============================= -->
+	<section class="menu-concept">
+	<div class="concept-inner">
+		<h2 class="concept-title">わたしたちのこだわり</h2>
+
+		<div class="concept-item">
+		<h3>ワイン</h3>
+		<p>自然農法で育てられた葡萄を使用したオーガニックワイン。添加物を極力抑え、果実そのものの優しい酸味と深みを楽しめます。白・赤いずれも、料理の味を引き立てる軽やかな口当たりです。</p>
+		</div>
+
+		<div class="concept-item">
+		<h3>サラダ</h3>
+		<p>地元の契約農家から届く旬の無農薬野菜をふんだんに使用。オリーブオイルとレモン果汁、天然塩のみで仕上げたシンプルなドレッシングが、野菜本来の甘みと香りを引き出します。</p>
+		</div>
+
+		<div class="concept-item">
+		<h3>スープ</h3>
+		<p>季節の根菜をゆっくりと煮込み、素材の旨みを凝縮したポタージュスープ。乳製品を使わず、豆乳と自家製ブイヨンでなめらかな口当たりに仕上げています。</p>
+		</div>
+
+		<div class="concept-item">
+		<h3>メイン</h3>
+		<p>放牧鶏のグリル、または有機大豆を使用したベジプレートからお選びいただけます。どちらも自然の恵みを生かした優しい味わいで、香ばしく焼き上げた旬野菜の付け合わせが彩りを添えます。</p>
+		</div>
+
+		<div class="concept-item">
+		<h3>飲み物各種</h3>
+		<p>自家製ハーブティー、有機りんごジュース、スパークリングウォーターなど、体にやさしい自然派ドリンクをご用意しております。お好みに合わせてお選びください。<br>
+		コーヒー・紅茶はフェアトレードの有機コーヒー豆をハンドドリップで丁寧に抽出。香ばしい香りと柔らかな苦みが特徴です。紅茶はオーガニックアッサムを使用し、深いコクと芳醇な香りをお楽しみいただけます。</p>
+		</div>
+
+		<div class="concept-item">
+		<h3>デザート</h3>
+		<p>国産小麦と甜菜糖を使用した自家製スイーツ。卵や乳製品を使わず、素材の甘みを生かした優しい味わい。季節のフルーツを添えてお届けします。</p>
+		</div>
+	</div>
+	</section>
+	<!--/.wrapper--></div>
+</main>
+
+<footer>
+	<div class="wrapper">
+		<ul>
+			<li class="menu1"><a href="../index.html">ホーム</a></li>
+			<li class="menu2"><a href="../menu/index.html">メニュー</a></li>
+			<li class="menu3"><a href="../product/index.html">生産者のこだわり</a></li>
+			<li class="menu4"><a href="../access/index.html">アクセス</a></li>
+			<li class="menu5"><a href="../reservation/index.html">予約フォーム</a></li>
+		</ul>
+		<p><small>TEL 0123-4567-89<br class="sp"> copyright &copy;2025 みどりの食卓</small></p>
+	<!--/.wrapper--></div>
+</footer>
+<script src="../assets/js/menu.js"></script>
+</body>
+</html>

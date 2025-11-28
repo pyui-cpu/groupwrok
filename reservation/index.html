@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<meta name="description" content="静かな緑に囲まれたレストラン「みどりの食卓」の予約フォームページです。">
+	<title>予約フォーム｜みどりの食卓</title>
+	<link rel="icon" href="../favicon.ico">
+	<!-- js -->
+	<script src="../assets/js/jquery-3.7.1.min.js"></script>
+	<script src="../assets/js/script.js"></script>
+	<!-- css -->
+	<link rel="stylesheet" href="../assets/css/reset.css">
+	<link rel="stylesheet" href="../assets/css/common.css">
+	<link rel="stylesheet" href="../assets/css/common_sp.css" media="(max-width: 700px)">
+	<link rel="stylesheet" href="../assets/css/reservation.css">
+</head>
+<body id="reservation">
+<header>
+	<div class="wrapper">
+		<h1><a href="../index.html"><img src="../assets/images/logo.png" alt="みどりの食卓" width="80" height="80"></a><span>みどりの食卓</span></h1>
+		<nav>
+			<input name="menu" type="checkbox" id="menu">
+			<ul>
+				<li class="menu1"><a href="../index.html">ホーム</a></li>
+				<li class="menu2"><a href="../menu/index.html">メニュー</a></li>
+				<li class="menu3"><a href="../product/index.html">生産者のこだわり</a></li>
+				<li class="menu4"><a href="../access/index.html">アクセス</a></li>
+				<li class="menu5"><a href="../reservation/index.html">予約フォーム</a></li>
+			</ul>
+		</nav>
+		<label for="menu" class="sp"><img src="../assets/images/nav.png" alt="ナビ" width="34" height="34"></label>
+	<!--/.wrapper--></div>
+</header>
+
+<main class="contents">
+	<section class="wrapper">
+		<h2>予約フォーム</h2>
+		<div id="inquiry" class="inquiry_area">
+			<form action="./thanks.html" method="post" class="inquiry_form">
+				<dl>
+					<div class="side">
+						<dt><small class="require">必須</small><label for="name">お名前</label></dt>
+						<dd><input type="text" name="name" value="" id="name" placeholder="お名前" required></dd>
+					</div>
+					<div class="side">
+						<dt><small class="require">必須</small><label for="email">メールアドレス</label></dt>
+						<dd><input type="email" name="email" value="" id="email" placeholder="半角英数記号" required></dd>
+					</div>
+					<div class="side">
+						<dt><small class="require">必須</small><label for="tel">電話番号</label></dt>
+						<dd><input type="tel" name="tel" value="" id="tel" placeholder="半角数字" 
+						required></dd>
+					</div>
+					<div class="side pull-down">
+						<dt><label for="time">ご希望の予約時間</label></dt>
+						<!-- <dd><input type="time" name="time" min="11:30" max="21:00" id="time" list="time-list" step="900"></dd> -->
+						<dd>
+							<select name="time" id="time">
+								<option value="--:--" selected>--:--</option>
+								<optgroup label="ランチ">
+									<option value="11:30">11:30</option>
+									<option value="12:00">12:00</option>
+									<option value="12:30">12:30</option>
+									<option value="13:00">13:00</option>
+									<option value="13:30">13:30</option>
+									<option value="14:00">14:00</option>
+								</optgroup>
+								<optgroup label="ディナー">
+									<option value="18:00">18:00</option>
+									<option value="18:30">18:30</option>
+									<option value="19:00">19:00</option>
+									<option value="19:30">19:30</option>
+									<option value="20:00">20:00</option>
+									<option value="20:30">20:30</option>
+									<option value="21:00">21:00</option>
+								</optgroup>
+							</select>
+						</dd>
+					</div>
+					<div class="text">
+						<p><label for="message">その他（お店へのリクエスト）</label></p>
+						<p><textarea type="message" name="message" rows="5" id="message" placeholder="お問合わせ内容"></textarea></p>
+					</div>
+				</dl>
+				<div class="checkbox">
+					<p>確認画面は表示されません。<br>上記内容にて送信しますので、よろしければチェックをいれてください。</p>
+					<input type="checkbox" name="input" value="yes" id="agree" required>
+				</div>
+				<div id="button">
+					<p class="button"><input type="submit" class="buttonText" value="ご予約を続ける" required></p>
+				</div>	
+			</form>			
+		</div><!--/#inquiry-->
+	</section>	<!--/.wrapper-->
+</main>
+
+<footer>
+	<div class="wrapper">
+		<ul>
+			<li class="menu1"><a href="../index.html">ホーム</a></li>
+			<li class="menu2"><a href="../menu/index.html">メニュー</a></li>
+			<li class="menu3"><a href="../product/index.html">生産者のこだわり</a></li>
+			<li class="menu4"><a href="../access/index.html">アクセス</a></li>
+			<li class="menu5"><a href="../reservation/index.html">予約フォーム</a></li>
+		</ul>
+		<p><small>TEL 0123-4567-89<br class="sp"> copyright &copy;2025 みどりの食卓</small></p>
+	<!--/.wrapper--></div>
+</footer>
+</body>
+</html>

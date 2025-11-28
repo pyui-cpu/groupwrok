@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<meta name="description" content="静かな緑に囲まれたレストラン「みどりの食卓」の予約フォームページです。">
+	<title>予約フォーム｜みどりの食卓</title>
+	<link rel="icon" href="../favicon.ico">
+	<!-- font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+	<!-- js -->
+	<script src="../assets/js/jquery-3.7.1.min.js"></script>
+	<script src="../assets/js/script.js"></script>
+	<!-- css -->
+	<link rel="stylesheet" href="../assets/css/reset.css">
+	<link rel="stylesheet" href="../assets/css/common.css">
+	<link rel="stylesheet" href="../assets/css/common_sp.css" media="(max-width: 700px)">
+	<link rel="stylesheet" href="../assets/css/reservation.css">
+	<link rel="stylesheet" href="../assets/css/thanks.css">
+</head>
+<body id="reservation">
+<header>
+	<div class="wrapper">
+		<h1><a href="../index.html"><img src="../assets/images/logo.png" alt="みどりの食卓" width="80" height="80"></a><span>みどりの食卓</span></h1>
+		<nav>
+			<input name="menu" type="checkbox" id="menu">
+			<ul>
+				<li class="menu1"><a href="../index.html">ホーム</a></li>
+				<li class="menu2"><a href="../menu/index.html">メニュー</a></li>
+				<li class="menu3"><a href="../product/index.html">生産者のこだわり</a></li>
+				<li class="menu4"><a href="../access/index.html">アクセス</a></li>
+				<li class="menu5"><a href="../reservation/index.html">予約フォーム</a></li>
+			</ul>
+		</nav>
+		<label for="menu" class="sp"><img src="../assets/images/nav.png" alt="ナビ" width="34" height="34"></label>
+	<!--/.wrapper--></div>
+</header>
+
+<main class="contents">
+	<div class="wrapper">
+		<div id="inquiry" class="inquiry_area">			
+			<form action="./thanks.html" method="post" class="inquiry_form">
+				<section class="checkbox">
+					<img src="../assets/images/check.png" alt="チェック済みアイコン" width="80" height="80">
+					<h2>ご予約・お問合わせが完了しました</h2>
+				</section>
+				<section>
+					<p>ご予約・お問い合わせいただきありがとうございます。<br>ご記入していただいた情報は無事に送信されました。</p>
+					<p><small>確認のため、お客様にご返信することがございます。</small></p>
+				</section>				
+				<section id="button">
+					<!--<p class="button"><input type="submit" class="return" value="戻る">-->
+					<p><a href="../index.html" class="button buttonText">戻る</a></p>
+				</section>	
+			</form>
+			
+		</div>
+	</div>		
+	<!--/.wrapper-->
+</main>
+
+<footer>
+	<div class="wrapper">
+		<ul>
+			<li class="menu1"><a href="../index.html">ホーム</a></li>
+			<li class="menu2"><a href="../menu/index.html">メニュー</a></li>
+			<li class="menu3"><a href="../product/index.html">生産者のこだわり</a></li>
+			<li class="menu4"><a href="../access/index.html">アクセス</a></li>
+			<li class="menu5"><a href="../reservation/index.html">予約フォーム</a></li>
+		</ul>
+		<p><small>TEL 0123-4567-89<br class="sp"> copyright &copy;2025 みどりの食卓</small></p>
+	<!--/.wrapper--></div>
+</footer>
+</body>
+</html>

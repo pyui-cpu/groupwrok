@@ -1,0 +1,214 @@
+@charset "utf-8";
+
+/*page固有ルート*/
+
+:root {
+  /*color*/
+  --font-color-menuPage: #000;
+ 
+}
+/* トップビジュアル */
+.hero {
+  width: 100%;
+  height: 234px;
+  
+  box-shadow: rgba(0, 0, 0, 0.5) 1px 1px 3px 3px;
+  margin-top: 5px;
+
+  margin-bottom: 80px;
+}
+.hero img {
+  width: 100%;
+  height: 100%;
+  max-height: 234px;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* ===============================
+   全体設定
+   =============================== */
+.menu-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 85px;
+  padding: 80px 0;
+  
+  color: var(--font-color-menuPage);
+  text-align: center;
+ 
+}
+.menu-column {
+  width: 594px;
+  background: #f4f4f512;
+  padding: 40px 16px;
+}
+.menu-title {
+  font-size: var(--fs-24px);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.menu-subtitle {
+  font-size: var(--fs-18px);
+  color: var(--font-color-menuPage);
+  margin-bottom: 24px;
+}
+.section-title {
+    text-align: center;
+}
+.lunch-title {
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  padding-bottom: 8px;
+}
+.lunch-sbtext {
+    margin-top: 32px;
+}
+/* ===============================
+   タブリンク（A/B）
+   =============================== */
+.dinner-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  padding-bottom: 8px;
+}
+.dinner-tabs a {
+  position: relative;
+  font-size: 0.945rem;
+  color: #444;
+  text-decoration: none;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+}
+.dinner-tabs a::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #619b61;
+  transition: width 0.3s ease;
+}
+.dinner-tabs a:hover::after,
+.dinner-tabs a.active::after {
+  width: 100%;
+}
+.dinner-tabs a.active {
+  color: #2e5939;
+  font-weight: 600;
+}
+/* ===============================
+   コース切替
+   =============================== */
+.dinner-course {
+  display: none;
+  line-height: 1.75;
+}
+.dinner-course.active {
+  display: block;
+}
+/* ===============================
+   テキスト
+   =============================== */
+.menu-section h3, h4, h5 {
+  margin: 20px 0 10px;
+  
+}
+.menu-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+.menu-section li {
+  margin-bottom: 4px;
+  color: var(--font-color-menuPage);
+}
+.menu-section p {
+  color: var(--font-color-menuPage);
+  line-height: 1.75;
+}
+/* ===============================
+   ドリンクセクション
+   =============================== */
+.menu-drink {
+  padding: 80px 0;
+  text-align: center;
+}
+.menu-drink .menu-column {
+  display: inline-block;
+  background: #ffffff;
+  padding: 40px 0px;
+  text-align: center;
+}
+.drink-table {
+  margin: 0 auto 32px;
+  width: 80%;
+  max-width: 480px;
+}
+.drink-table-cell {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) minmax(43px, auto);
+  padding: 8px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+.drink-table-cell dt {
+  text-align: left;
+}
+.drink-table-cell dd {
+  text-align: right;
+}
+.is-border-none {
+  border: none;
+}
+/* ===============================
+   こだわりセクション
+   =============================== */
+.menu-concept {
+  background: rgba(230, 230, 230, 0.5);
+  padding: 20px 0 120px;
+  text-align: center;
+}
+
+.concept-inner {
+  width: 80%;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.concept-title {
+  
+  letter-spacing: 0.08em;
+  
+  margin-bottom: 64px;
+ 
+}
+
+.concept-item {
+  margin-bottom: 56px;
+  text-align: center;
+}
+
+.concept-item h3 {
+  font-size: var(--fs-18px);
+  color: var(--font-color-menuPage);
+  margin-bottom: 10px;
+  display: inline-block;
+  border-bottom: 1px solid rgba(46, 89, 57, 0.2);
+  padding-bottom: 6px;
+}
+
+.concept-item p {
+  font-size: 0.945rem;
+  line-height: 1.9;
+  color: #4a4a4a;
+  width: 90%;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
